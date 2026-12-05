@@ -1,0 +1,12 @@
+torch>=2.0.0
+diffusers>=0.30.0,<1
+transformers>=4.40.0,<6
+accelerate>=0.30.0,<2
+huggingface-hub>=0.23.0,<2
+safetensors>=0.4.2
+streamlit>=1.39.0
+streamlit-drawable-canvas>=0.9.3
+pyngrok>=7.1.0
+numpy>=1.24.0
+Pillow>=9.5.0
+matplotlib>=3.7.0
